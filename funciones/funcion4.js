@@ -1,6 +1,7 @@
 // ==================================================
 // ============ FUNCIONES PARTE #4 ==================
 // ==================================================
+// Finalizado
 
 async function postExiste(postId) {
     const res = await fetch(`http://localhost:3000/posts/${postId}`);
@@ -13,6 +14,7 @@ async function postTieneComentarios(postId) {
     return comentarios.length > 0;
 }
 
+// -------- Solicitud 8 --------
 async function eliminarPost(postId) {
 
     // validar que el post exista

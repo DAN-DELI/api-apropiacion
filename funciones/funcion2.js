@@ -1,6 +1,7 @@
 // ==================================================
 // ============ FUNCIONES PARTE #2 ==================
 // ==================================================
+// Finalizado
 
 async function usuarioExiste(userId) {
     const res = await fetch(`http://localhost:3000/users/${userId}`);
@@ -60,5 +61,6 @@ async function crearComentario(postId, contenido) {
 
 export {
     crearPost,
-    crearComentario
+    crearComentario,
+    postExiste,
 };

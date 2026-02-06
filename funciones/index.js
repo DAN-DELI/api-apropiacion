@@ -1,2 +1,5 @@
-export * from "./funcion1"
-export * from "./funcion2"
+export * from "./funcion1.js"
+export * from "./funcion2.js"
+export * from "./funcion3.js"
+export * from "./funcion4.js"
+// export * from "./funcion5.js"
