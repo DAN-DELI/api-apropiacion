@@ -1,8 +1,13 @@
 // ==================================================
 // ============ EJECUCIÓN PARTE #4 ==================
 // ==================================================
+// Finalizado
 
-import { eliminarPost } from "../funciones/funcion4.js";
+// COMENTARIO: Este metodo permite eliminar posts que no esten asociados a comentarios.
+
+import { 
+    eliminarPost
+ } from "../funciones/funcion4.js";
 
 async function ejecutarParte4() {
 

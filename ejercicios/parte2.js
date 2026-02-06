@@ -1,6 +1,7 @@
 // ==================================================
 // ============ EJERCICIO PARTE #2 ==================
 // ==================================================
+// Finalizado
 
 import {
     crearPost,
@@ -34,7 +35,7 @@ async function ejecutarParte2() {
         return;
     }
 
-    console.log("✅ Comentario creado:", comentario);
+    console.log("Comentario creado:", comentario);
 }
 
 ejecutarParte2();
